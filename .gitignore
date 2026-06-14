@@ -1,0 +1,14 @@
+# 编译产物
+*.o
+*.out
+modbus_example
+modbus_server_example
+modbus_test_client
+modbus_verify
+
+# IDE / 系统
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
